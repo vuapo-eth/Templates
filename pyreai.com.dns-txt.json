@@ -1,0 +1,16 @@
+{
+  "providerId": "pyreai.com",
+  "providerName": "Pyre AI",
+  "serviceId": "dns-txt",
+  "serviceName": "Pyre AI TXT record",
+  "version": 1,
+  "logoUrl": "https://app.pyreai.com/favicon.ico",
+  "description": "Adds one TXT record that Pyre AI asked for, for example email sending or domain verification.",
+  "variableDescription": "recordhost is the record's host relative to the domain (@ for the bare domain); value is the TXT content.",
+  "syncBlock": false,
+  "syncPubKeyDomain": "pyreai.com",
+  "syncRedirectDomain": "app.pyreai.com",
+  "records": [
+    { "type": "TXT", "host": "%recordhost%", "data": "%value%", "ttl": 3600, "txtConflictMatchingMode": "None" }
+  ]
+}
