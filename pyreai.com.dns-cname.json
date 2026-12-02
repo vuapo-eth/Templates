@@ -1,0 +1,16 @@
+{
+  "providerId": "pyreai.com",
+  "providerName": "Pyre AI",
+  "serviceId": "dns-cname",
+  "serviceName": "Pyre AI CNAME record",
+  "version": 1,
+  "logoUrl": "https://app.pyreai.com/favicon.ico",
+  "description": "Adds one CNAME record that Pyre AI asked for, for example a tracking or sending domain.",
+  "variableDescription": "recordhost is the record's host relative to the domain; value is the target host name.",
+  "syncBlock": false,
+  "syncPubKeyDomain": "pyreai.com",
+  "syncRedirectDomain": "app.pyreai.com",
+  "records": [
+    { "type": "CNAME", "host": "%recordhost%", "pointsTo": "%value%", "ttl": 3600 }
+  ]
+}
