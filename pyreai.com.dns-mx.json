@@ -1,0 +1,16 @@
+{
+  "providerId": "pyreai.com",
+  "providerName": "Pyre AI",
+  "serviceId": "dns-mx",
+  "serviceName": "Pyre AI MX record",
+  "version": 1,
+  "logoUrl": "https://app.pyreai.com/favicon.ico",
+  "description": "Adds one MX record that Pyre AI asked for, for example for receiving or sending email.",
+  "variableDescription": "recordhost is the record's host relative to the domain (@ for the bare domain); value is the mail server; priority is its preference.",
+  "syncBlock": false,
+  "syncPubKeyDomain": "pyreai.com",
+  "syncRedirectDomain": "app.pyreai.com",
+  "records": [
+    { "type": "MX", "host": "%recordhost%", "pointsTo": "%value%", "priority": "%priority%", "ttl": 3600 }
+  ]
+}
