@@ -1,0 +1,16 @@
+{
+  "providerId": "pyreai.com",
+  "providerName": "Pyre AI",
+  "serviceId": "dns-a",
+  "serviceName": "Pyre AI A record",
+  "version": 1,
+  "logoUrl": "https://app.pyreai.com/favicon.ico",
+  "description": "Adds one A record that Pyre AI asked for, for example pointing a domain at your new site.",
+  "variableDescription": "recordhost is the record's host relative to the domain (@ for the bare domain); value is the IPv4 address.",
+  "syncBlock": false,
+  "syncPubKeyDomain": "pyreai.com",
+  "syncRedirectDomain": "app.pyreai.com",
+  "records": [
+    { "type": "A", "host": "%recordhost%", "pointsTo": "%value%", "ttl": 3600 }
+  ]
+}
